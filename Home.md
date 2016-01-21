@@ -1,13 +1,7 @@
+Kyle MacLagan
+CSCI223-The Citadel-Spring2016
 Problem 1.1.35 in the text book solution:
 
-
-`// Updated: 1/21/16 01:32am
-// Kyle MacLagan
-// CSCI 223 PA01
-
-import java.util.Arrays;
-
-public class PA01recent {
 
 	public static void main(String[] args) {
 
