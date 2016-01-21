@@ -61,4 +61,3 @@ Problem 1.1.35 in the text book solution:
 		// System.out.println("Index: " + i + " P-Value: " + percentage[i] + "
 		// A-Value: " + actual[i]);
 	}
-}`
